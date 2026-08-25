@@ -1,0 +1,12 @@
+{
+  "name": "janji-jus-landing",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Landing page Janji Jus - Integrasi Mengantar + Cashi.id dengan backend Google Apps Script",
+  "scripts": {
+    "dev": "echo 'Buka index.html dengan Live Server'",
+    "build": "echo 'Tidak ada build step, ini pure static'"
+  },
+  "author": "azmiparira",
+  "license": "MIT"
+}
